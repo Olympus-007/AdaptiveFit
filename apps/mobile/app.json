@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "AdaptiveFit",
+    "slug": "adaptivefit",
+    "version": "1.0.0",
+    "scheme": "adaptivefit",
+    "ios": {
+      "bundleIdentifier": "com.adaptivefit.mobile"
+    },
+    "android": {
+      "package": "com.adaptivefit.mobile"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "AdaptiveFit uses motion data to count your steps."
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

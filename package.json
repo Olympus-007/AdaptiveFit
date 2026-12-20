@@ -1,0 +1,24 @@
+{
+  "name": "adaptivefit",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "workspaces": [
+    "apps/web",
+    "apps/mobile",
+    "packages/shared"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @adaptivefit/web",
+    "dev:mobile": "npm run start --workspace @adaptivefit/mobile",
+    "build:web": "npm run build --workspace @adaptivefit/web",
+    "start:web": "npm run start --workspace @adaptivefit/web",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "dependencies": {
+    "expo-router": "~58.0.29",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  }
+}
